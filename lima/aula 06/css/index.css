@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+body{
+    background-color:#ffc0cb ;
+}
+#quadrado{
+    background-color: white;
+    border-radius: 70px;
+    width: 75%;
+    height: 60%;
+    text-align: center;
+    margin: auto;
+}
+#ana{
+    width: 250px;
+    float: right;
+    border-radius: 30px;
+}

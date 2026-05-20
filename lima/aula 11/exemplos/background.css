@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /*height: 100vh;
+    background: linear-gradient(45deg,grey, black, white);*/
+    background:linear-gradient(rgba(0,0,0,0.8)), rgba(0,0,0,0.8) url(imagens/fundo.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}

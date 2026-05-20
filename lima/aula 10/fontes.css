@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+p{
+     font-family: "Bitcount Grid Double", system-ui;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+NZ+Guides&display=swap');
+h1{
+ font-family: "Playwrite NZ Guides", cursive;
+}

@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.item1{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+}
+.item2{
+    background-color: green;
+    width: 200px;
+    height: 200px;
+}
+.item3{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 100px;
+}

@@ -1,0 +1,19 @@
+
+.item1{
+    background-color: red;
+    width: 300px;
+    height: 300px;
+}
+.item2{
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    position: sticky;
+    left: 300px;
+    bottom: 0;
+}
+.item3{
+    background-color: green;
+    width: 300px;
+    height: 300px;
+}

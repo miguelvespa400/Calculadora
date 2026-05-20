@@ -1,0 +1,23 @@
+html{
+    background-color: gray;
+}
+#button{
+  background-color: rgb(54, 51, 227);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: 1s;
+  box-shadow: 4px 4px 5px rgb(142, 142, 248);
+  border-radius: 8px;
+  cursor: pointer;
+    transition: 0.3s;
+}
+input{
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 6px;
+}
+button:hover{
+    background-color: rgb(255, 5, 5);
+}

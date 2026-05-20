@@ -1,0 +1,58 @@
+#button{
+     width: 90%;
+    padding: 15px;
+    background-color: #c0392b;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #e74c3c;
+}
+#form{    
+    background-color: #2C2C2C;
+    width: 100%;
+   color: #FFFFFF;
+}
+#caixa{
+    background-color: #808080;
+    padding: 10px;
+    border-radius: 5px;
+}
+#form{
+    text-align: center;
+}
+#atendimento{
+    background-color: gray;
+    text-shadow: 4px, 4px, 10px;
+    color: #FFFFFF;
+    text-align: center;
+}
+#select{
+     padding: 6px;
+    border-radius: 5px;
+}
+.container{
+ width: 500px;
+    margin: auto;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+}
+div{
+    margin-top: 15px;
+}
+input[type="text"]{
+    width: 80%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+h3{
+    background-color: #FFD700;
+}
+html{
+    background-color: #1E1E1E;
+}

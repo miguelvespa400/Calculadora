@@ -1,0 +1,62 @@
+#terco{
+ width: 450px;
+}
+#get{
+    width: 350px;
+}
+#home{
+    background-color: gray;
+    text-align: center;
+}
+#sobre{
+    background-color: gray;
+    text-align: center;
+}
+#Contato{
+    background-color: gray;
+    color: white;
+    text-align: center;
+}
+a{
+     display: flex;
+  justify-content: center; 
+  text-decoration: none;
+  color: black;
+
+}
+html{
+    background-color: #000000;
+    
+}
+
+nav {
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center; 
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+h2{
+    color: white;
+}
+#tel{
+    width: 15px;
+    
+}
+#email{
+    width: 15px;
+    
+}
