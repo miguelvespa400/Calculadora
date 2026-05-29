@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="juros.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Saiba Mais Sobre juros</title>
+</head>
+<body>
+    <div class="container">
+        <button class="btn-voltar" onclick="window.location.href='index.html'">← Voltar</button>
+        
+        <h1>Entendendo os Juros</h1>
+        
+        <div class="intro">
+            <p>Os juros representam o valor pago pelo uso do dinheiro ao longo do tempo. Eles são utilizados em empréstimos, financiamentos, investimentos e compras parceladas. Em outras palavras, os juros funcionam como uma recompensa para quem empresta dinheiro e como um custo para quem pega dinheiro emprestado.</p>
+            <p>Existem dois principais tipos de juros utilizados na matemática financeira: <strong>Juros Simples</strong> e <strong>Juros Compostos</strong>.</p>
+        </div>
+
+        <div class="cards-container">
+            <!-- Card Juros Simples -->
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <h2>Juros Simples</h2>
+                    <span class="card-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <p>Nos juros simples, a taxa de juros é aplicada apenas sobre o valor inicial da aplicação ou da dívida, chamado de capital. Isso significa que os juros não aumentam ao longo do tempo, pois são sempre calculados sobre o mesmo valor.</p>
+                    <p>Esse tipo de juros é mais utilizado em operações financeiras de curto prazo.</p>
+                    
+                    <h3>Fórmula</h3>
+                    <p class="formula">J = C × i × t</p>
+                    
+                    <h3>Significado</h3>
+                    <p class="significado">
+                        <strong>J</strong> = Juros<br>
+                        <strong>C</strong> = Capital (valor inicial)<br>
+                        <strong>i</strong> = Taxa de juros (em decimal)<br>
+                        <strong>t</strong> = Tempo (em períodos)
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card Juros Compostos -->
+            <div class="card">
+                <div class="card-header" onclick="toggleCard(this)">
+                    <h2>Juros Compostos</h2>
+                    <span class="card-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <p>Nos juros compostos, os juros são calculados sobre o capital inicial e também sobre os juros acumulados nos períodos anteriores. Por isso, eles são conhecidos como "juros sobre juros".</p>
+                    <p>Esse modelo é o mais utilizado por bancos, cartões de crédito e investimentos de longo prazo.</p>
+                    
+                    <h3>Fórmula</h3>
+                    <p class="formula">M = C × (1 + i)^t</p>
+                    
+                    <h3>Significado</h3>
+                    <p class="significado">
+                        <strong>M</strong> = Montante (valor final)<br>
+                        <strong>C</strong> = Capital (valor inicial)<br>
+                        <strong>i</strong> = Taxa de juros (em decimal)<br>
+                        <strong>t</strong> = Tempo (em períodos)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="juros.js"></script>
+</body>
+</html>
