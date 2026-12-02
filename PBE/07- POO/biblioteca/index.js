@@ -25,12 +25,10 @@ async function cadastrarUsuario() {
   const email = await perguntar("E-mail: ");
 
   if (tipo === "1") {
-    const matricula = await perguntar("Matrícula: ");
-    biblioteca.cadastrarUsuario(new Leitor(id, nome, email, matricula));
+    biblioteca.cadastrarUsuario(new Leitor(id, nome, email));
   } else if (tipo === "2") {
-    const registro = await perguntar("Registro funcional: ");
     biblioteca.cadastrarUsuario(
-      new Bibliotecario(id, nome, email, registro),
+      new Bibliotecario(id, nome, email),
     );
   } else {
     throw new Error("Tipo de usuário inválido.");

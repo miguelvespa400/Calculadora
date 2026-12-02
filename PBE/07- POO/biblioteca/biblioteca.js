@@ -24,22 +24,9 @@ class Usuario {
   }
 }
 
-class Leitor extends Usuario {
-  constructor(id, nome, email, matricula) {
-    super(id, nome, email);
-    this.matricula = exigirTexto(matricula, "Matrícula");
-  }
-}
+class Leitor extends Usuario {}
 
-class Bibliotecario extends Usuario {
-  constructor(id, nome, email, registroFuncional) {
-    super(id, nome, email);
-    this.registroFuncional = exigirTexto(
-      registroFuncional,
-      "Registro funcional",
-    );
-  }
-}
+class Bibliotecario extends Usuario {}
 
 class Livro {
   constructor(isbn, titulo, editora, genero) {

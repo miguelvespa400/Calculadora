@@ -11,10 +11,10 @@ const {
 function criarAcervo() {
   const biblioteca = new Biblioteca();
   const bibliotecario = biblioteca.cadastrarUsuario(
-    new Bibliotecario("b1", "Ana", "ana@escola.br", "RF-01"),
+    new Bibliotecario("b1", "Ana", "ana@escola.br"),
   );
   const leitor = biblioteca.cadastrarUsuario(
-    new Leitor("l1", "Bruno", "bruno@escola.br", "MAT-01"),
+    new Leitor("l1", "Bruno", "bruno@escola.br"),
   );
   biblioteca.cadastrarLivro(
     bibliotecario,
@@ -46,7 +46,7 @@ test("empresta, renova, devolve e mantém o histórico do leitor", () => {
 test("impede empréstimo de exemplar indisponível e devolução por outro leitor", () => {
   const { biblioteca, leitor } = criarAcervo();
   const outroLeitor = biblioteca.cadastrarUsuario(
-    new Leitor("l2", "Carla", "carla@escola.br", "MAT-02"),
+    new Leitor("l2", "Carla", "carla@escola.br"),
   );
   biblioteca.realizarEmprestimo(leitor, "EX-01");
 
@@ -81,7 +81,7 @@ test("rejeita identificadores duplicados e prazo inválido", () => {
 
   assert.throws(
     () => biblioteca.cadastrarUsuario(
-      new Leitor("l1", "Outro Leitor", "outro@escola.br", "MAT-03"),
+      new Leitor("l1", "Outro Leitor", "outro@escola.br"),
     ),
     /Já existe um usuário/,
   );

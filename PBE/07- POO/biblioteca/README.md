@@ -26,7 +26,7 @@ em arquivo ou banco de dados não faz parte desta versão inicial.
 
 - Cadastro de livros com ISBN, título, editora e gênero.
 - Cadastro de vários exemplares por livro, com código e status individual.
-- Cadastro de leitores (matrícula) e bibliotecários (registro funcional).
+- Cadastro de leitores e bibliotecários com identificador, nome e e-mail.
 - Empréstimos, devoluções e renovações com prazo padrão de 14 dias.
 - Histórico do leitor e consulta administrativa dos empréstimos de um usuário.
 - Controle de permissões para operações administrativas.
